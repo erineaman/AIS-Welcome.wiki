@@ -4,5 +4,5 @@
 <p>
 * Innovation Studio Roadshow
 <p>
-* [Innovation Toolkit](https://github.com/erineaman/AIS-Welcome/InnovationStudioToolkit_11.6.pdf)
+* [Innovation Toolkit](AIS-Welcome/InnovationStudioToolkit_11.6.pdf)
 <p>
