@@ -1,2 +1,2 @@
-The Studio<br>
+The Studio<p>
 [Studio Microsite](http://aisinnovation.com/microsite/)
